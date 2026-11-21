@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "es.startups-espanolas/notas-de-prensa",
   "title": "Startups Españolas press desk",
-  "description": "For agencies and PR teams: submit press releases, follow status, get the live URL for reports.",
-  "version": "1.0.1",
+  "description": "For agencies and PR teams: submit press releases, find published ones, get live URLs for reports.",
+  "version": "1.1.0",
   "websiteUrl": "https://startups-espanolas.es/en/press/",
   "repository": {
     "url": "https://github.com/martinschenk/startups-espanolas-mcp",

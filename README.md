@@ -2,7 +2,7 @@
 
 Remote MCP server of [Startups Españolas](https://startups-espanolas.es/en/press/): an assistant can look up the publications of the network, read the terms, submit a press release for editorial review and follow its status. The network is made of Startups Españolas, Empresas Españolas and Inmobiliarias Españolas, Spanish-language media for company news in Spain. Releases can be written in any language.
 
-**Typical use:** an agency or a communications team asks its assistant to submit a press release, check its status and bring back the published URL for the client report. Nothing is bought or paid through the tools.
+**Typical use:** an agency or a communications team asks its assistant to submit a press release, find the ones already published, check its status and bring back the published URL for the client report. Nothing is bought or paid through the tools.
 
 - **Endpoint:** `https://app.startups-espanolas.es/mcp` (Streamable HTTP, stateless)
 - **Authentication:** none
@@ -15,6 +15,7 @@ This repository only describes the server; the server itself runs at app.startup
 - `ver_medios` (List the publications: name, address, topics, what each accepts, link to its criteria page; read only)
 - `ver_condiciones` (Terms: free allowance, packages, labelling of paid and free releases, what is not published, how the process works; read only; call it before `enviar_nota`)
 - `enviar_nota` (Submit a press release for review: `email`, `empresa`, `titulo`, `texto` of 400 to 20,000 characters; optional `nombre`, `web_empresa`, `medio_preferido`, `embargo`, `language`)
+- `buscar_notas` (Find published press releases for a company or website domain: title, publication, date, URL, labelling; public information only, at most 20 results; read only)
 - `estado_nota` (Status of a submission by ticket: waiting for confirmation, in review, published with its address, rejected, answered by email, waiting for payment, expired; read only)
 
 **No tool moves money.** `enviar_nota` only sends a fixed confirmation request (the headline and a short code, never the text of the release) to the sender address. The review starts only after the sender answers that email, so nobody can submit in the name of an address they do not control. Publication is an editorial decision and is not guaranteed.
