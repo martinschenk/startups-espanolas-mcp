@@ -1,7 +1,7 @@
 {
   "name": "startups-espanolas",
-  "version": "1.0.0",
-  "description": "Submit a press release to Startups Españolas, Empresas Españolas and Inmobiliarias Españolas, check the terms and follow its status.",
+  "version": "1.0.1",
+  "description": "For agencies and PR teams: submit a press release to Startups Españolas, Empresas Españolas and Inmobiliarias Españolas, follow its status and get the published URL for the client report.",
   "author": {
     "name": "Startups Españolas",
     "email": "prensa@startups-espanolas.es",
@@ -10,7 +10,15 @@
   "homepage": "https://startups-espanolas.es/en/press/",
   "repository": "https://github.com/martinschenk/startups-espanolas-mcp",
   "license": "MIT",
-  "keywords": ["press release", "press", "startups", "news", "Spain", "PR", "media"],
+  "keywords": [
+    "press release",
+    "press",
+    "startups",
+    "news",
+    "Spain",
+    "PR",
+    "media"
+  ],
   "icon": ".claude-plugin/icon.png",
   "displayName": "Startups Españolas press desk",
   "privacyPolicyUrl": "https://startups-espanolas.es/privacy-statement-eu/",

@@ -2,6 +2,8 @@
 
 Remote MCP server of [Startups Españolas](https://startups-espanolas.es/en/press/): an assistant can look up the publications of the network, read the terms, submit a press release for editorial review and follow its status. The network is made of Startups Españolas, Empresas Españolas and Inmobiliarias Españolas, Spanish-language media for company news in Spain. Releases can be written in any language.
 
+**Typical use:** an agency or a communications team asks its assistant to submit a press release, check its status and bring back the published URL for the client report. Nothing is bought or paid through the tools.
+
 - **Endpoint:** `https://app.startups-espanolas.es/mcp` (Streamable HTTP, stateless)
 - **Authentication:** none
 - **Operator:** Martin Schenk S.L., Madrid, Spain
