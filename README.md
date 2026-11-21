@@ -1,0 +1,38 @@
+# Startups Españolas press desk (MCP server)
+
+Remote MCP server of [Startups Españolas](https://startups-espanolas.es/en/press/): an assistant can look up the publications of the network, read the terms, submit a press release for editorial review and follow its status. The network is made of Startups Españolas, Empresas Españolas and Inmobiliarias Españolas, Spanish-language media for company news in Spain. Releases can be written in any language.
+
+- **Endpoint:** `https://app.startups-espanolas.es/mcp` (Streamable HTTP, stateless)
+- **Authentication:** none
+- **Operator:** Martin Schenk S.L., Madrid, Spain
+
+This repository only describes the server; the server itself runs at app.startups-espanolas.es.
+
+## Tools
+
+- `ver_medios` (List the publications: name, address, topics, what each accepts, link to its criteria page; read only)
+- `ver_condiciones` (Terms: free allowance, packages, labelling of paid and free releases, what is not published, how the process works; read only; call it before `enviar_nota`)
+- `enviar_nota` (Submit a press release for review: `email`, `empresa`, `titulo`, `texto` of 400 to 20,000 characters; optional `nombre`, `web_empresa`, `medio_preferido`, `embargo`, `language`)
+- `estado_nota` (Status of a submission by ticket: waiting for confirmation, in review, published with its address, rejected, answered by email, waiting for payment, expired; read only)
+
+**No tool moves money.** `enviar_nota` only sends a fixed confirmation request (the headline and a short code, never the text of the release) to the sender address. The review starts only after the sender answers that email, so nobody can submit in the name of an address they do not control. Publication is an editorial decision and is not guaranteed.
+
+## Connect in your assistant
+
+- **Claude (claude.ai, Desktop):** Settings → Connectors → Add custom connector → URL `https://app.startups-espanolas.es/mcp`
+- **Claude Code (plugin, with a skill that says when to use it):** `/plugin install startups-espanolas --marketplace martinschenk/startups-espanolas-mcp`
+- **Claude Code (server only):** `claude mcp add --transport http startups-espanolas https://app.startups-espanolas.es/mcp`
+- **Cursor, VS Code, ChatGPT developer mode, Gemini, Mistral Le Chat, Perplexity, other clients:** add a remote MCP server with the URL `https://app.startups-espanolas.es/mcp`
+
+## Example
+
+> "Send this press release to Startups Españolas: [text]. Sender is prensa@example.com, company Example S.L."
+
+The assistant reads the terms, submits the release and tells the sender to answer the confirmation email.
+
+## Criteria and legal
+
+- Criteria and how to send a release: https://startups-espanolas.es/en/press/ and https://startups-espanolas.es/notas-de-prensa/
+- Privacy: https://startups-espanolas.es/privacy-statement-eu/
+- Legal notice: https://startups-espanolas.es/avisos-legales/
+- Contact: prensa@startups-espanolas.es

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "startups-espanolas": {
+      "type": "http",
+      "url": "https://app.startups-espanolas.es/mcp"
+    }
+  }
+}

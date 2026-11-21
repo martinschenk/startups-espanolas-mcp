@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "es.startups-espanolas/notas-de-prensa",
+  "title": "Startups Españolas press desk",
+  "description": "Submit press releases to Startups Españolas and sister media in Spain; confirmed by email reply.",
+  "version": "1.0.0",
+  "websiteUrl": "https://startups-espanolas.es/en/press/",
+  "repository": {
+    "url": "https://github.com/martinschenk/startups-espanolas-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/martinschenk/startups-espanolas-mcp/main/plugin/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.startups-espanolas.es/mcp"
+    }
+  ]
+}

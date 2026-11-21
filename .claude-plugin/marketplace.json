@@ -1,0 +1,17 @@
+{
+  "name": "startups-espanolas",
+  "owner": {
+    "name": "Startups Españolas",
+    "email": "prensa@startups-espanolas.es"
+  },
+  "description": "Startups Españolas press desk: submit press releases to a network of Spanish business media from your assistant.",
+  "plugins": [
+    {
+      "name": "startups-espanolas",
+      "source": "./plugin",
+      "description": "Submit a press release to Startups Españolas, Empresas Españolas and Inmobiliarias Españolas, check the terms and follow its status.",
+      "category": "productivity",
+      "homepage": "https://startups-espanolas.es/en/press/"
+    }
+  ]
+}
