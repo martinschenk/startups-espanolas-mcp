@@ -13,10 +13,10 @@ This repository only describes the server; the server itself runs at app.startup
 ## Tools
 
 - `ver_medios` (List the publications: name, address, topics, what each accepts, link to its criteria page; read only)
-- `ver_condiciones` (Terms: free allowance, packages, labelling of paid and free releases, what is not published, how the process works; read only; call it before `enviar_nota`)
-- `enviar_nota` (Submit a press release for review: `email`, `empresa`, `titulo`, `texto` of 400 to 20,000 characters; optional `nombre`, `web_empresa`, `medio_preferido`, `embargo`, `language`)
+- `ver_condiciones` (Terms: free allowance, packages with net and gross prices, labelling of paid and free releases, what is not published, how the process works; as text and as fixed fields; read only; call it before `enviar_nota`)
+- `enviar_nota` (Submit a press release for review: `email`, `empresa`, `titulo`, `texto` of 400 to 20,000 characters; optional `nombre`, `web_empresa`, `medio_preferido`, `embargo`, `language`, `idioma`, `rubrica`, `enlace`, `texto_enlace`)
 - `buscar_notas` (Find published press releases for a company or website domain: title, publication, date, URL, labelling; public information only, at most 20 results; read only)
-- `estado_nota` (Status of a submission by ticket: waiting for confirmation, in review, published with its address, rejected, answered by email, waiting for payment, expired; read only)
+- `estado_nota` (Status of a submission by ticket: waiting for confirmation, in review, published with its address, rejected, answered by email, waiting for payment, expired. After the sender has confirmed and the release has passed review, the ticket also shows the sender's balance, the package prices and the same payment links as the offer email when payment is due, and the evidence after publication; read only)
 
 **No tool moves money.** `enviar_nota` only sends a fixed confirmation request (the headline and a short code, never the text of the release) to the sender address. The review starts only after the sender answers that email, so nobody can submit in the name of an address they do not control. Publication is an editorial decision and is not guaranteed.
 
